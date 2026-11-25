@@ -60,7 +60,7 @@ Contact: [juan@juanfelipe.dev](mailto:juan@juanfelipe.dev)
 - [Pixel Art no Affinity: Pixel Persona e Nearest Neighbor](https://cursogame.dev/blog/affinity-pixel-art)
 - [Affinity Studio Chega de Graça ao iPad: O Que Muda Para Você](https://cursogame.dev/blog/affinity-studio-ipad-gratis)
 - [Como Fazer Agua em Pixel Art para Jogos 2D](https://cursogame.dev/blog/agua-pixel-art-jogos-2d)
-- [Algoritmo da Steam: Como a Loja Decide Quais Jogos Mostrar](https://cursogame.dev/blog/algoritmo-da-steam-como-funciona)
+- [Airbnb como jogo de gestão: lições para criar tycoon](https://cursogame.dev/blog/airbnb-jogo-de-gestao-design-tycoon)
 <!-- BLOG:END -->
 
 <p align="right"><a href="https://cursogame.dev/blog">todos os artigos →</a></p>
