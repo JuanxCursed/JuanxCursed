@@ -53,14 +53,14 @@ Contact: [juan@juanfelipe.dev](mailto:juan@juanfelipe.dev)
 <!-- BLOG:START -->
 - [007 First Light vende 3 milhões em duas semanas na Steam](https://cursogame.dev/blog/007-first-light-3-milhoes-duas-semanas)
 - [12 princípios da animação: exemplos em jogos, do squash ao apelo](https://cursogame.dev/blog/12-principios-da-animacao-jogos)
+- [20 Games Challenge: Como Fazer o Desafio na Godot 4](https://cursogame.dev/blog/20-games-challenge-aprender-game-dev)
 - [20 Second Game Jam 2026: Faça um Jogo de 20 Segundos](https://cursogame.dev/blog/20-second-game-jam-2026)
+- [Pesquisa da indústria brasileira de games 2026: prévia e dados](https://cursogame.dev/blog/abragames-pesquisa-industria-games-2026-previa)
 - [MEI para Desenvolvedor de Jogos: Pode? CNAE, Imposto e Teto](https://cursogame.dev/blog/abrir-empresa-jogos-mei-brasil)
 - [Como Aceitar Doações no Seu Jogo Indie com Ko-fi](https://cursogame.dev/blog/aceitar-doacoes-jogo-ko-fi)
 - [Affinity ou Photoshop Para Arte de Jogos: Qual Usar?](https://cursogame.dev/blog/affinity-ou-photoshop-arte-de-jogos)
 - [Pixel Art no Affinity: Pixel Persona e Nearest Neighbor](https://cursogame.dev/blog/affinity-pixel-art)
 - [Affinity Studio Chega de Graça ao iPad: O Que Muda Para Você](https://cursogame.dev/blog/affinity-studio-ipad-gratis)
-- [Como Fazer Agua em Pixel Art para Jogos 2D](https://cursogame.dev/blog/agua-pixel-art-jogos-2d)
-- [Airbnb como jogo de gestão: lições para criar tycoon](https://cursogame.dev/blog/airbnb-jogo-de-gestao-design-tycoon)
 <!-- BLOG:END -->
 
 <p align="right"><a href="https://cursogame.dev/blog">todos os artigos →</a></p>
