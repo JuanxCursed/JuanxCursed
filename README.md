@@ -22,18 +22,18 @@
 </p>
 
 <p align="center">
-  <a href="https://lp.cursogame.dev?utm_source=gh&utm_medium=profile&utm_campaign=github-readme"><img src="assets/curso.png" alt="CursoGame.Dev. Aqui você não assiste aulas. Você constrói jogos publicáveis, com acompanhamento, feedback real e cobrança de execução. Quero descobrir se faz sentido pra mim." width="100%" /></a>
+  <a href="https://cursogame.dev/?utm_source=gh&utm_medium=profile&utm_campaign=github-readme"><img src="assets/curso.png" alt="CursoGame.Dev. Aqui você não assiste aulas. Você constrói jogos publicáveis, com acompanhamento, feedback real e cobrança de execução. Quero descobrir se faz sentido pra mim." width="100%" /></a>
 </p>
 
 ### 🇧🇷 Sobre
 
-Programo há mais de 20 anos. Fundei o Studio Married Games em 2013 e fiz jogos pra Petrobras, Bauducco, Submarino, Fini e C&A. Hoje faço jogos na **[Playborn Games](https://playborn.games)** e formo novos game devs no **[CursoGame.Dev](https://lp.cursogame.dev?utm_source=gh&utm_medium=profile&utm_campaign=github-readme)**, onde você constrói jogos publicáveis, com acompanhamento, feedback real e cobrança de execução.
+Programo há mais de 20 anos. Fundei o Studio Married Games em 2013 e fiz jogos pra Petrobras, Bauducco, Submarino, Fini e C&A. Hoje faço jogos na **[Playborn Games](https://playborn.games)** e formo novos game devs no **[CursoGame.Dev](https://cursogame.dev/?utm_source=gh&utm_medium=profile&utm_campaign=github-readme)**, onde você constrói jogos publicáveis, com acompanhamento, feedback real e cobrança de execução.
 
 Contato: [juan@juanfelipe.dev](mailto:juan@juanfelipe.dev)
 
 ### 🇺🇸 About
 
-I've been programming for 20+ years. I founded Studio Married Games in 2013 and made games for Petrobras, Bauducco, Submarino, Fini and C&A. Today I make games at **[Playborn Games](https://playborn.games)** and train new game devs at **[CursoGame.Dev](https://lp.cursogame.dev?utm_source=gh&utm_medium=profile&utm_campaign=github-readme)**, where you build publishable games with guidance, real feedback and accountability.
+I've been programming for 20+ years. I founded Studio Married Games in 2013 and made games for Petrobras, Bauducco, Submarino, Fini and C&A. Today I make games at **[Playborn Games](https://playborn.games)** and train new game devs at **[CursoGame.Dev](https://cursogame.dev/?utm_source=gh&utm_medium=profile&utm_campaign=github-readme)**, where you build publishable games with guidance, real feedback and accountability.
 
 Contact: [juan@juanfelipe.dev](mailto:juan@juanfelipe.dev)
 
